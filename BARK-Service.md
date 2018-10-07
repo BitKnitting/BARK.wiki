@@ -1,0 +1,1 @@
+The systemd service, [BARK.service](https://github.com/BitKnitting/BARK/blob/master/BARK.service) is used to run the Bark program between reboots of the Raspberry Pi, [I wrote up my knowledge of using systemd services within the should_i_water wiki](https://github.com/BitKnitting/should_I_water/wiki/systemd-services).  I followed the steps given in the should_i_water wiki.
