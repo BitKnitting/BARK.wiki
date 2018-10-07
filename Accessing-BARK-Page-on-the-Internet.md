@@ -1,0 +1,1 @@
+I use port forwarding to get to the BARK web page when I am not on my local network.  Like many routers, to get to my router on our local network, I open a browser page and go to http://192.168.1.1/.  From here I go through the steps to set up [port forwarding](https://youtu.be/-K6jMYBfuIY?t=85).
