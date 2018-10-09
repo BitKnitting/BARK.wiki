@@ -3,7 +3,7 @@
 Here is an image of the wiring for opening/closing:
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vSnt4pQOTLswGxTolnC7VzP57li3PUgRc3R0P-5hDc4vbjpfB_7foypjZWerhnbgrkISCYjIqOQATdE/pub?w=960&amp;h=720">  
   
-The  [linear actuator](https://amzn.to/2oMgtea)  is opened or closed by two [relays](https://amzn.to/2Q9Pm9i). The two relays are connected to 12V power and one of the wires that powers the linear actuator.  The HIGH voltage to a relay is sent through a GPIO.  
+The  [linear actuator](https://amzn.to/2oMgtea)  is opened or closed by two [relays](https://amzn.to/2Q9Pm9i). One side of the relay is connected to 12V power and one of the wires that powers the linear actuator.  The other side is connected to Raspberry Pi's power.  The COM wire is attached to GPIO pins on the Raspberry Pi.
 # Detecting How Far Open The Door Is
 The requirements:  
 * Detect if the door is open or closed.
