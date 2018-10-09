@@ -9,6 +9,7 @@ The requirements:
 * Detect if the door is open or closed.
 * Open only to the amount the dogs need to get out.
 * Close to a tightness, but not so much the hardware gets out of alignment.  
-I am using [Adafruit's VL6180X Distance Sensor Breakout](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout/overview)
+I am using [Adafruit's VL6180X Distance Sensor Breakout](https://learn.adafruit.com/adafruit-vl6180x-time-of-flight-micro-lidar-distance-sensor-breakout/overview)  
+<p align="center"><img src="https://cdn-learn.adafruit.com/assets/assets/000/037/605/original/proximity_pinouts.jpg" alt="text" width=400></p> 
 
 According to [the manufacturer of the actuator](https://amzn.to/2zZQndQ) I am using, the rod moves in an out at a speed of 0.39 inches/sec (10 mm/s).
