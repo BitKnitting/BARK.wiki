@@ -1,0 +1,2 @@
+I regularly use Flask in my projects as the Web Server.  During this project, I increased my knowledge of Flask to include:  
+* Using the [python-dotenv package](https://pypi.org/project/python-dotenv/) to set private and public environment variables. [A Quick Overview of Using Python Dotenv in Flask 1.0](https://www.youtube.com/watch?v=QtACou6PsWI) provides information on using both the .flashenv and .env files.
